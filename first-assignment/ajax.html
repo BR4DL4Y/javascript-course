@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AJAX - Random Dog Viewer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header and nav -->
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#about-me">About me</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a href="operators.html">Operators</a></li>
+        <li><a href="calculator.html">Calculator</a></li>
+        <li><a href="ajax.html">AJAX</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main content -->
+  <main class="ajax-section">
+    <section>
+      <h1>Random Dog Generator</h1>
+      <p>Fetch random dog photos asynchronously from the Dog CEO API using <code>fetch()</code> and JSON.</p>
+
+      <div class="dog-frame">
+        <img id="dog-img" src="" alt="Random dog photo from Dog CEO API">
+        <p id="dog-msg">Loading dog image...</p>
+        <button id="load-dog-btn" type="button">Get Another Dog</button>
+      </div>
+    </section>
+    <hr>
+    <footer>
+      <p>&copy; 2026 - my web page</p>
+    </footer>
+  </main>
+
+  <script src="ajax.js"></script>
+</body>
+</html>
