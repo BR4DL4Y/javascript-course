@@ -4,7 +4,7 @@ A collection of introductory exercises built with semantic HTML, CSS, and vanill
 
 ## Project pages
 
-- [Home and CSS shapes](https://br4dl4y.github.io/javascript-course/first-assignment/)
+- [Home and CSS shapes](html/index.html)
 - [JavaScript conditionals](html/operators.html)
 - [Console calculator](html/calculator.html)
 - [Random dog image viewer](html/ajax.html)
