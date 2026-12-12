@@ -1,11 +1,16 @@
-#  JavaScript & Web Development Course
+# JavaScript Course
 
-Official repository for practices and projects of the JavaScript Software Development virtual course.
+This repository contains the practical JavaScript course I took before entering ITLA (Instituto Tecnológico de las Américas), with hands-on exercises and browser projects.
 
-## Live Projects & Deliveries
+## Course homepage
 
- **Module 1: Practice Project (HTML & CSS)**
-  - [View Webpage Live](https://BR4DL4Y.github.io/javascript-course/first-assignment/)
-  - [Source Code Repository](https://github.com/BR4DL4Y/javascript-course)
-    
-> *Self-taught learning journey powered by freeCodeCamp.
+[Open the course homepage](https://br4dl4y.github.io/javascript-course/first-assignment/).
+
+## Repository contents
+
+- [`first-assignment/`](first-assignment/) — course exercises and browser projects.
+- [Module guide](first-assignment/README.md) — project links, details, and folder layout.
+
+## Getting started
+
+Open `first-assignment/html/index.html` in a browser to explore the projects locally. The AJAX exercise fetches images from the [Dog CEO API](https://dog.ceo/dog-api/). The conditionals exercise uses browser prompts; open the browser console to see its output.

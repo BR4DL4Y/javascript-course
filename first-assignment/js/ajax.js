@@ -18,6 +18,7 @@ function fetchRandomDog() {
     .then((data) => {
       if (dogImg && data.message) {
         dogImg.src = data.message;
+        dogImg.hidden = false;
       }
       if (dogMsg) {
         dogMsg.textContent = "Image loaded from Dog CEO API.";
