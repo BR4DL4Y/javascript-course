@@ -8,7 +8,6 @@ A collection of introductory exercises built with semantic HTML, CSS, and vanill
 - [JavaScript conditionals](html/operators.html)
 - [Console calculator](html/calculator.html)
 - [Random dog image viewer](html/ajax.html)
-- [HTML and CSS course notes](../notes/module-01-html-css.md)
 
 ## Folder structure
 

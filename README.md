@@ -1,18 +1,16 @@
 # JavaScript Course
 
-Course exercises and small projects exploring web development with HTML, CSS, and JavaScript.
+This repository contains the practical JavaScript course I took before entering ITLA (Instituto Tecnológico de las Américas), with hands-on exercises and browser projects.
+
+## Course homepage
+
+[Open the course homepage](https://br4dl4y.github.io/javascript-course/first-assignment/).
 
 ## Repository contents
 
-| Path | Description |
-| --- | --- |
-| [`first-assignment/`](first-assignment/) | Module 1 exercises and browser projects |
-| [`notes/`](notes/) | Course notes and reference material |
-
-## Module 1: HTML, CSS, and JavaScript
-
-The project pages are published with [GitHub Pages](https://br4dl4y.github.io/javascript-course/first-assignment/). See the [module guide](first-assignment/README.md) for page links, project details, and the folder layout.
+- [`first-assignment/`](first-assignment/) — course exercises and browser projects.
+- [Module guide](first-assignment/README.md) — project links, details, and folder layout.
 
 ## Getting started
 
-Open `first-assignment/html/index.html` in a browser to explore the project locally. The AJAX exercise fetches images from the [Dog CEO API](https://dog.ceo/dog-api/). The conditionals exercise uses browser prompts; open the browser console to see its output.
+Open `first-assignment/html/index.html` in a browser to explore the projects locally. The AJAX exercise fetches images from the [Dog CEO API](https://dog.ceo/dog-api/). The conditionals exercise uses browser prompts; open the browser console to see its output.
