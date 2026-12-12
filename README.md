@@ -4,7 +4,7 @@ This repository contains the practical JavaScript course I took before entering 
 
 ## Course homepage
 
-[Open the course homepage]([https://br4dl4y.github.io/javascript-course/first-assignment/](https://br4dl4y.github.io/javascript-course/)).
+[Open the first assignment](https://br4dl4y.github.io/javascript-course/first-assignment/)
 
 ## Repository contents
 
