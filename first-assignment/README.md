@@ -1,14 +1,27 @@
-# First Assignment - HTML & CSS Practice
+# Module 1: Web Development Practice
 
-A modern, responsive, and lightweight practice webpage built from scratch using semantic HTML5 and custom CSS3.
+A collection of introductory exercises built with semantic HTML, CSS, and vanilla JavaScript.
 
-## Features & Technologies
-- **Semantic HTML5:** Structured using `<header>`, `<main>`, `<section>`, and `<footer>` tags to improve SEO and accessibility.
-- **Modern CSS3 Flexbox:** Clean layout alignment for navigation bars and geometry containers.
-- **Smooth Animations:** Custom CSS transitions for hover states, scale effects, and smooth scrolling (`scroll-behavior: smooth`).
-- **Catppuccin Palette:** Carefully chosen dark-mode color scheme (`#181825`) with soft pastel accents.
+## Project pages
 
-##  About This Project
-As a self-taught developer learning through **freeCodeCamp**, this project represents a solid foundation in front-end development. It's an incredible opportunity that I won't waste. 
+- [Home and CSS shapes](https://br4dl4y.github.io/javascript-course/first-assignment/)
+- [JavaScript conditionals](html/operators.html)
+- [Console calculator](html/calculator.html)
+- [Random dog image viewer](html/ajax.html)
+- [HTML and CSS course notes](../notes/module-01-html-css.md)
 
-Stay tuned.
+## Folder structure
+
+```text
+first-assignment/
+├── html/       Page markup
+├── js/         Page scripts
+├── styles/     Shared stylesheets
+└── README.md   Module guide
+```
+
+The `index.html` file in this directory is a small compatibility entry point for the existing GitHub Pages URL. The project pages themselves are kept in `html/`.
+
+## Run locally
+
+Open `html/index.html` in a browser. The conditionals page displays browser prompts, and its results are also written to the developer console. The calculator is available as `calculate(number, operator, number)` in the console. The AJAX page needs an internet connection to request an image from the Dog CEO API.
