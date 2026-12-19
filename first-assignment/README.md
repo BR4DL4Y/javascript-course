@@ -8,6 +8,8 @@ A collection of introductory exercises built with semantic HTML, CSS, and vanill
 - [JavaScript conditionals](html/operators.html)
 - [Console calculator](html/calculator.html)
 - [Random dog image viewer](html/ajax.html)
+- [Pokémon explorer](html/pokemon.html)
+- [Digimon explorer](html/digimon.html)
 
 ## Folder structure
 
@@ -23,4 +25,4 @@ The `index.html` file in this directory is a small compatibility entry point for
 
 ## Run locally
 
-Open `html/index.html` in a browser. The conditionals page displays browser prompts, and its results are also written to the developer console. The calculator is available as `calculate(number, operator, number)` in the console. The AJAX page needs an internet connection to request an image from the Dog CEO API.
+Open `html/index.html` in a browser. The conditionals page displays browser prompts, and its results are also written to the developer console. The calculator is available as `calculate(number, operator, number)` in the console. The AJAX, Pokémon, and Digimon pages need an internet connection to request data from their APIs.
