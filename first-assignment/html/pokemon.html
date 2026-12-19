@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pokémon Explorer</title>
+  <link rel="stylesheet" href="../styles/styles.css">
+  <script src="../js/pokemon.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="operators.html">Operators</a></li>
+        <li><a href="calculator.html">Calculator</a></li>
+        <li><a href="ajax.html">AJAX</a></li>
+        <li><a href="digimon.html">Digimon</a></li>
+        <li><a href="pokemon.html" aria-current="page">Pokémon</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1>Pokémon Explorer</h1>
+      <p>Browse Pokémon or search by name or Pokédex number.</p>
+      <p id="pokemon-status" role="status" aria-live="polite">Loading Pokémon...</p>
+
+      <form id="pokemon-search-form" class="pokemon-controls">
+        <label class="visually-hidden" for="pokemon-search">Pokémon name or number</label>
+        <input id="pokemon-search" type="search" placeholder="Name or Pokédex number" autocomplete="off">
+        <button type="submit">Search</button>
+        <button id="pokemon-reset" type="button">Browse all</button>
+      </form>
+
+      <div id="pokemon-list" class="pokemon-grid" aria-live="polite"></div>
+      <div class="pokemon-pagination">
+        <button id="pokemon-previous" type="button" disabled>Previous</button>
+        <span id="pokemon-page" aria-live="polite"></span>
+        <button id="pokemon-next" type="button">Next</button>
+      </div>
+    </section>
+
+    <hr>
+    <footer>
+      <p><a href="index.html">Back to home</a> | <a href="https://github.com/BR4DL4Y/javascript-course">View repository</a></p>
+      <p>&copy; 2026 JavaScript Course</p>
+    </footer>
+  </main>
+</body>
+</html>
