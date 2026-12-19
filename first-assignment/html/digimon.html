@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Final Practice - Digimon API</title>
+  <link rel="stylesheet" href="../styles/styles.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="operators.html">Operators</a></li>
+        <li><a href="calculator.html">Calculator</a></li>
+        <li><a href="ajax.html">AJAX</a></li>
+        <li><a href="digimon.html" aria-current="page">Digimon</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1>Digimon API</h1>
+      <p id="digimon-status">Click "Cargar datos" to load Digimon cards.</p>
+
+      <div class="digimon-controls">
+        <button id="load-digimon" type="button">Cargar datos</button>
+        <input id="digimon-search" type="text" placeholder="Search by name or level...">
+      </div>
+
+      <div id="digimon-list" class="digimon-grid"></div>
+    </section>
+
+    <hr>
+    <footer>
+      <p><a href="index.html">Back to home</a> | <a href="https://github.com/BR4DL4Y/javascript-course">View repository</a></p>
+      <p>&copy; 2026 JavaScript Course</p>
+    </footer>
+  </main>
+
+  <script src="js/digimon.js"></script>
+</body>
+</html>
